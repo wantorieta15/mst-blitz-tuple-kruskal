@@ -71,6 +71,10 @@ def solve() -> None:
         taken = 0
         needed = n - 1
         for w, u, v in edges:
+            if u == v:
+                # Self-loops can never join two components; skip the
+                # two find() calls entirely.
+                continue
             ru = find(u)
             rv = find(v)
             if ru == rv:

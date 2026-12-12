@@ -1,3 +1,9 @@
+![Make Fun bounty](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa.svg)
+![Rank](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa/wantorieta15/mst-blitz-tuple-kruskal/rank.svg)
+![Reward](https://make.fun/badge/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa/wantorieta15/mst-blitz-tuple-kruskal/reward.svg)
+
+Bounty: https://make.fun/c/u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa
+
 # Minimum Spanning Tree Blitz
 
 Fast exact MST solver in pure Python 3.13 (standard library only).
